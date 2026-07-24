@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <button class="theme">Light Mode</button>
+    <main class="main">
+      <nav class="nav">
+        <h1 class="main-heading">Your Personal Task Manager</h1>
+        <button class="create-button">New Task</button>
+      </nav>
+      <section class="container">
+       
+      </section>
+      <form class="form" action="">
+        <input class="task" type="text" placeholder="Task Name" />
+        <select name="Categories" id="category">
+          <optgroup label="select">
+            <option value="" selected disabled hidden>category</option>
+            <option value="study">Study</option>
+            <option value="health">Health</option>
+            <option value="sport">Sport</option>
+            <option value="art">Art</option>
+          </optgroup>
+        </select>
+        <button class="submit">Submit</button>
+        <i id="close" class="ri-close-line"></i>
+      </form>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
